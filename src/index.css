@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-ivory: #f9f6ee;
+    --bg-oat: #edf2ee;
+    --bg-sand: #f7efe0;
+    --bg-card: #ffffff;
+    --ink-charcoal: #222b29;
+    --ink-muted: #4b5854;
+    --ink-subtle: #6b7873;
+    --border-warm: #dce3dd;
+    --forest: #1a5653;
+    --forest-dark: #13413f;
+    --sage: #4e7a5b;
+    --sage-soft: #e8f2eb;
+    --saffron: #c87a28;
+    --saffron-soft: #fdf4e3;
+    --terracotta: #b94e3e;
+    --terracotta-soft: #fcece9;
+    --slate-blue: #3b5978;
+    --slate-blue-soft: #edf3f8;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-ivory);
+    color: var(--ink-charcoal);
+  }
+
+  body {
+    font-family: 'Lato', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-ivory);
+    color: var(--ink-charcoal);
+    line-height: 1.68;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: 'Fraunces', 'Noto Serif Devanagari', Georgia, serif;
+    letter-spacing: -0.015em;
+  }
+}
+
+.font-editorial {
+  font-family: 'Fraunces', 'Noto Serif Devanagari', Georgia, serif;
+}
+
+.font-sans-ui {
+  font-family: 'Lato', 'Noto Sans Devanagari', sans-serif;
+}
+
+.editorial-rule {
+  border-top: 1px solid var(--border-warm);
+}
+
+.editorial-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-warm);
+  border-radius: 10px;
+  box-shadow: 0 3px 14px rgba(26, 86, 83, 0.045);
+}
+
+.editorial-card-muted {
+  background-color: var(--bg-sand);
+  border: 1px solid #eadcc2;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #edf2ee;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b7c7be;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1a5653;
+}
